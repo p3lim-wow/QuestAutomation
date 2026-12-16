@@ -35,3 +35,4 @@ modules/training.lua
 modules/unknown.lua
 modules/wilderling.lua
 modules/reflect.lua
+modules/wintercarol.lua
