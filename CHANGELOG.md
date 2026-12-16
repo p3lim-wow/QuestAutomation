@@ -1,3 +1,8 @@
+### Changes in 120107.21-Release:
+
+- Added: Support for caroling in neighborhoods
+- Changed: Update Interface version
+
 ### Changes in 120000.20-Release:
 
 - Changed: Update Interface version
